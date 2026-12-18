@@ -1,0 +1,21 @@
+h1 {
+    text-align: center;
+}
+#hrneto {
+    border: none;
+    height: 2px;
+    background-color: black;
+}
+#content {
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 80%;
+    padding-left: 5px;
+    padding-right: 5px;
+    margin: 0 auto;
+    background-color: lightgray;
+}
+.AngPogiKo {
+    text-align: center;
+}
